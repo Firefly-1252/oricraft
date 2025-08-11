@@ -1,0 +1,13 @@
+{
+  "itemGroup.oricraft": "Example Mod Tab",
+  "block.oricraft.example_block": "Example Block",
+  "item.oricraft.example_item": "Example Item",
+
+  "oricraft.configuration.title": "OriCraft Configs",
+  "oricraft.configuration.section.oricraft.common.toml": "OriCraft Configs",
+  "oricraft.configuration.section.oricraft.common.toml.title": "OriCraft Configs",
+  "oricraft.configuration.items": "Item List",
+  "oricraft.configuration.logDirtBlock": "Log Dirt Block",
+  "oricraft.configuration.magicNumberIntroduction": "Magic Number Text",
+  "oricraft.configuration.magicNumber": "Magic Number"
+}
